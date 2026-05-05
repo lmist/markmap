@@ -13,7 +13,7 @@
     "lerna": "^8.0.1",
     "read-package-up": "^11.0.0",
     "typedoc": "^0.25.6",
-    "vite": "^5.0.10"
+    "vite": "^6.4.2"
   },
   "scripts": {
     "prepare": "husky install",
